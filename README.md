@@ -1,6 +1,6 @@
 # rutherz34
 
-Developer website for my apps.
+This repository stores files for my applications
 
 ## Apps
 
