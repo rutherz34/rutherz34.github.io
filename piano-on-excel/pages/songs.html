@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Songs · Piano on Excel</title>
+  <meta name="description" content="Four songs to play on Piano on Excel, and how to paste a song onto the Music sheet or write your own.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body data-base="../">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="wordmark" href="../index.html">PIANO <span>ON</span> EXCEL</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html#features">Features</a></li>
+          <li><a href="get-started.html">Get started</a></li>
+          <li><a href="songs.html" aria-current="page">Songs</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="build-piano.html">Build Piano from Scratch!</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary btn--small" href="../assets/downloads/Piano-on-Excel.zip" download>Download</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <a class="crumb" href="../index.html">← Piano on Excel</a>
+        <p class="kicker">Songs</p>
+        <h1>Four songs, ready to play</h1>
+        <p class="lead">Each song is a CSV file: one row for each note, chord or rest. They are in the music folder of the download, and you can also get them here.</p>
+      </div>
+    </section>
+
+    <section class="section section--band">
+      <div class="wrap">
+        <ul class="song-list reveal">
+          <li class="song">
+            <span class="song__num">01</span>
+            <div>
+              <h3>The Entertainer</h3>
+              <p>Scott Joplin · 2,621 rows · tempo 90</p>
+            </div>
+            <a class="btn btn--ghost btn--small" href="../assets/downloads/music/the-entertainer.csv" download>Download CSV</a>
+          </li>
+          <li class="song">
+            <span class="song__num">02</span>
+            <div>
+              <h3>The Blue Danube</h3>
+              <p>Johann Strauss II · 236 rows · tempo 150</p>
+            </div>
+            <a class="btn btn--ghost btn--small" href="../assets/downloads/music/the-blue-danube.csv" download>Download CSV</a>
+          </li>
+          <li class="song">
+            <span class="song__num">03</span>
+            <div>
+              <h3>In the Hall of the Mountain King</h3>
+              <p>Edvard Grieg · 593 rows · tempo 100</p>
+            </div>
+            <a class="btn btn--ghost btn--small" href="../assets/downloads/music/in-the-hall-of-the-mountain-king.csv" download>Download CSV</a>
+          </li>
+          <li class="song">
+            <span class="song__num">04</span>
+            <div>
+              <h3>Winter, from The Four Seasons</h3>
+              <p>Antonio Vivaldi · 2,713 rows · tempo 80</p>
+            </div>
+            <a class="btn btn--ghost btn--small" href="../assets/downloads/music/vivaldi-winter.csv" download>Download CSV</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap two-col">
+        <div class="reveal">
+          <p class="kicker">Play a song</p>
+          <h2 class="title">Paste it from cell B6</h2>
+          <ol class="plain-list">
+            <li>Open a song's CSV file in Excel.</li>
+            <li>Copy its rows, without the headings.</li>
+            <li>In <code>piano.xlsm</code>, open the Music sheet, click cell <strong>B6</strong> and paste.</li>
+            <li>Go to the Piano sheet and click the triangle. The keys light up as the song plays.</li>
+          </ol>
+          <p>If a cell turns a colour, the piano cannot play it. Correct the cell and the song plays again.</p>
+        </div>
+        <div class="reveal">
+          <p class="kicker">Write your own</p>
+          <h2 class="title">Note, Beats, Tempo</h2>
+          <p>Column B is the note, column C how many beats it lasts, column D the speed in beats per minute. A chord joins notes with +, and R is a rest.</p>
+          <table class="sheet">
+            <thead>
+              <tr><th></th><th>B: Note</th><th>C: Beats</th><th>D: Tempo</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>6</td><td>E4</td><td>1</td><td>120</td></tr>
+              <tr><td>7</td><td>E4</td><td>1</td><td></td></tr>
+              <tr><td>8</td><td>F4</td><td>1</td><td></td></tr>
+              <tr><td>9</td><td>G4</td><td>1</td><td></td></tr>
+              <tr><td>10</td><td>C4+E4+G4</td><td>2</td><td></td></tr>
+            </tbody>
+          </table>
+          <p class="keyboard-note">The start of Ode to Joy. The User's Manual explains every rule of the format.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="wordmark" href="../index.html">PIANO <span>ON</span> EXCEL</a>
+          <p>A playable piano in an Excel workbook, for Windows and Mac.</p>
+        </div>
+        <div>
+          <h2>Site</h2>
+          <ul>
+            <li><a href="get-started.html">Get started</a></li>
+            <li><a href="songs.html" aria-current="page">Songs</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Files</h2>
+          <ul>
+            <li><a href="../assets/downloads/Piano-on-Excel.zip" download>Download (zip)</a></li>
+            <li><a href="../assets/downloads/Users-Manual.pdf">User's Manual (PDF)</a></li>
+            <li><a href="../assets/downloads/README.txt">README</a></li>
+            <li><a href="../assets/downloads/SOUNDS-LICENSE.txt">Sounds license</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-base">The piano sounds are by Liam Lee (MIT License). Microsoft Excel is a trademark of Microsoft Corporation. This project is not affiliated with Microsoft. © 2026 Piano on Excel.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ · Piano on Excel</title>
+  <meta name="description" content="Answers to common questions about Piano on Excel: macros, sound, Excel on the web, the Mac helpers, and songs.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body data-base="../">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="wordmark" href="../index.html">PIANO <span>ON</span> EXCEL</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html#features">Features</a></li>
+          <li><a href="get-started.html">Get started</a></li>
+          <li><a href="songs.html">Songs</a></li>
+          <li><a href="faq.html" aria-current="page">FAQ</a></li>
+          <li><a href="build-piano.html">Build Piano from Scratch!</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary btn--small" href="../assets/downloads/Piano-on-Excel.zip" download>Download</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <a class="crumb" href="../index.html">← Piano on Excel</a>
+        <p class="kicker">FAQ</p>
+        <h1>Questions and fixes</h1>
+        <p class="lead">The common problems, and what to do. The User's Manual has the full list.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="faq reveal">
+          <details>
+            <summary>Nothing happens when I click a key</summary>
+            <div class="faq__answer">
+              <p>The macros are off. Close the workbook, open it again, and click <strong>Enable Content</strong> (Windows) or <strong>Enable Macros</strong> (Mac).</p>
+              <p>On Windows, if a red SECURITY RISK bar shows, <a href="get-started.html">unblock the workbook</a> first. Also check that the file name ends in <code>.xlsm</code>: an <code>.xlsx</code> copy has no macros.</p>
+            </div>
+          </details>
+          <details>
+            <summary>I click a key but hear no sound</summary>
+            <div class="faq__answer">
+              <p>Turn your computer's sound up and check the speaker or headphones. Then check that the folder <code>piano-88-keys-mp3</code> is next to <code>piano.xlsm</code>, with its name unchanged.</p>
+              <p>On a Mac, <a href="get-started.html">install the sound helpers</a>. To let the piano check itself, open the list of macros, click <strong>CheckPiano</strong> and then <strong>Run</strong>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>A message says that Excel is giving a web address</summary>
+            <div class="faq__answer">
+              <p>The folder is on a web drive, such as OneDrive or SharePoint. Move the whole folder to a normal place, such as Downloads. On Windows, Desktop and Documents are often linked to OneDrive.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Does it work in Excel on the web, or on an iPad?</summary>
+            <div class="faq__answer">
+              <p>No. The piano runs on macros, which need the Excel desktop app on Windows or Mac.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Why is there a Terminal step on a Mac?</summary>
+            <div class="faq__answer">
+              <p>Excel on a Mac cannot play sounds by itself. The command copies two small sound helpers into Excel's own script folder. It also removes the "downloaded from the internet" mark from those two copies, because macOS would not run them otherwise.</p>
+            </div>
+          </details>
+          <details>
+            <summary>A cell on the Music sheet has turned a colour</summary>
+            <div class="faq__answer">
+              <p>The piano cannot play that cell, and the song waits until it is correct. Red means it is not a piano note. Purple means Beats is not a number. Blue means there are beats but no note. Light yellow means the tempo is not between 20 and 400.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Can I add my own songs?</summary>
+            <div class="faq__answer">
+              <p>Yes. Write one row for each note on the Music sheet, from cell B6: the note, its beats and, if you like, a tempo. See <a href="songs.html">Songs</a> for an example.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Where do the piano sounds come from?</summary>
+            <div class="faq__answer">
+              <p>The 88 piano sounds are by Liam Lee, under the MIT License. See the <a href="../assets/downloads/SOUNDS-LICENSE.txt">sounds license</a>.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band cta-band">
+      <div class="wrap reveal">
+        <p class="kicker">Still stuck?</p>
+        <h2 class="title">Read the User's Manual</h2>
+        <p class="lead">Every task and every fix, step by step.</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="../assets/downloads/Users-Manual.pdf">Open the manual (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="wordmark" href="../index.html">PIANO <span>ON</span> EXCEL</a>
+          <p>A playable piano in an Excel workbook, for Windows and Mac.</p>
+        </div>
+        <div>
+          <h2>Site</h2>
+          <ul>
+            <li><a href="get-started.html">Get started</a></li>
+            <li><a href="songs.html">Songs</a></li>
+            <li><a href="faq.html" aria-current="page">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Files</h2>
+          <ul>
+            <li><a href="../assets/downloads/Piano-on-Excel.zip" download>Download (zip)</a></li>
+            <li><a href="../assets/downloads/Users-Manual.pdf">User's Manual (PDF)</a></li>
+            <li><a href="../assets/downloads/README.txt">README</a></li>
+            <li><a href="../assets/downloads/SOUNDS-LICENSE.txt">Sounds license</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-base">The piano sounds are by Liam Lee (MIT License). Microsoft Excel is a trademark of Microsoft Corporation. This project is not affiliated with Microsoft. © 2026 Piano on Excel.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+/* Home page of rutherz34.github.io. Same look as Piano on Excel: Open Sans, black, one yellow. */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap");
+
+:root {
+  --ink: #000;
+  --mute: #5c5c5c;
+  --yellow: #ffd700;
+  --grey: #f2f2f2;
+  --sans: "Open Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --gutter: clamp(1.125rem, 5vw, 5rem);
+  --max: 56rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: #fff; font: 400 1rem/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+
+.wrap { max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); }
+
+.hero { background: var(--yellow); padding-block: clamp(3rem, 9vw, 6rem); }
+.hero h1 { margin: 0 0 0.5rem; font-size: clamp(2rem, 6vw, 3.5rem); font-weight: 800; line-height: 1.1; }
+.hero p { margin: 0; font-size: 1.15rem; }
+
+.sites { padding-block: clamp(2.5rem, 7vw, 5rem); }
+.sites h2 { margin: 0 0 1.5rem; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.sites ul { display: grid; gap: 1rem; margin: 0; padding: 0; list-style: none; }
+
+.site { display: block; padding: 1.5rem; border: 1.5px solid var(--ink); border-radius: 6px; text-decoration: none; transition: background 0.2s, transform 0.2s; }
+.site:hover, .site:focus-visible { background: var(--yellow); transform: translateY(-2px); }
+.site h3 { margin: 0 0 0.25rem; font-size: 1.35rem; font-weight: 700; }
+.site p { margin: 0; color: var(--mute); }
+.site:hover p, .site:focus-visible p { color: var(--ink); }
+.site__go { display: inline-block; margin-top: 0.75rem; font-weight: 700; }
+
+.foot { background: var(--grey); padding-block: 1.5rem; font-size: 0.9rem; color: var(--mute); }

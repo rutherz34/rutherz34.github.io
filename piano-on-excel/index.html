@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Piano on Excel: a playable piano in a spreadsheet</title>
+  <meta name="description" content="Piano on Excel turns an Excel workbook into an 88-key piano. Click or type to play, paste in a song, and record what you play. Free download for Excel on Windows and Mac.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-base="">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="wordmark" href="index.html">PIANO <span>ON</span> EXCEL</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="pages/get-started.html">Get started</a></li>
+          <li><a href="pages/songs.html">Songs</a></li>
+          <li><a href="pages/faq.html">FAQ</a></li>
+          <li><a href="pages/build-piano.html">Build Piano from Scratch!</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary btn--small" href="assets/downloads/Piano-on-Excel.zip" download>Download</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">A playable piano in a spreadsheet</p>
+          <h1>Piano on Excel</h1>
+          <p class="hero-line">88 keys, real piano sound, and songs you write in cells. All inside one Excel workbook.</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="assets/downloads/Piano-on-Excel.zip" download>
+              Download for Excel <span class="btn__meta" data-download-size></span>
+            </a>
+            <a class="btn btn--ghost" href="assets/downloads/Users-Manual.pdf">Read the User's Manual</a>
+          </div>
+          <p class="hero-note">Free. Needs the Excel desktop app on Windows, or on a Mac with macOS 13 or later.</p>
+        </div>
+        <figure class="frame">
+          <img src="assets/img/cover-piano.png" width="3600" height="2400" alt="Drawing of the Piano sheet in Excel: a keyboard with one key lit yellow, and play, pause and stop buttons above it.">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="try">
+      <div class="wrap try-grid">
+        <div class="reveal">
+          <p class="kicker">Try it here</p>
+          <h2 class="title">Hear it before you download</h2>
+          <p class="lead">These are the same piano sounds that the workbook plays. Click a key, or type Q W E R T Y U I and 2 3 5 6 7, the same letters as on the Piano sheet. Try E E R T, T R E W.</p>
+        </div>
+        <div class="reveal">
+          <div class="keyboard" role="group" aria-label="One octave of the piano, from C4 to C5">
+            <button class="key key--white" type="button" data-note="C4" data-key="q" aria-label="C4">C4<span class="key__hint">Q</span></button>
+            <button class="key key--white" type="button" data-note="D4" data-key="w" aria-label="D4">D4<span class="key__hint">W</span></button>
+            <button class="key key--white" type="button" data-note="E4" data-key="e" aria-label="E4">E4<span class="key__hint">E</span></button>
+            <button class="key key--white" type="button" data-note="F4" data-key="r" aria-label="F4">F4<span class="key__hint">R</span></button>
+            <button class="key key--white" type="button" data-note="G4" data-key="t" aria-label="G4">G4<span class="key__hint">T</span></button>
+            <button class="key key--white" type="button" data-note="A4" data-key="y" aria-label="A4">A4<span class="key__hint">Y</span></button>
+            <button class="key key--white" type="button" data-note="B4" data-key="u" aria-label="B4">B4<span class="key__hint">U</span></button>
+            <button class="key key--white" type="button" data-note="C5" data-key="i" aria-label="C5">C5<span class="key__hint">I</span></button>
+            <button class="key key--black key--at1" type="button" data-note="Db4" data-key="2" aria-label="D flat 4"><span class="key__hint">2</span></button>
+            <button class="key key--black key--at2" type="button" data-note="Eb4" data-key="3" aria-label="E flat 4"><span class="key__hint">3</span></button>
+            <button class="key key--black key--at4" type="button" data-note="Gb4" data-key="5" aria-label="G flat 4"><span class="key__hint">5</span></button>
+            <button class="key key--black key--at5" type="button" data-note="Ab4" data-key="6" aria-label="A flat 4"><span class="key__hint">6</span></button>
+            <button class="key key--black key--at6" type="button" data-note="Bb4" data-key="7" aria-label="B flat 4"><span class="key__hint">7</span></button>
+          </div>
+          <p class="keyboard-note">One octave here. The workbook has all 88 keys, from A0 to C8.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="features">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">What it does</p>
+          <h2 class="title">A real instrument, made of cells</h2>
+        </div>
+        <div class="cards reveal">
+          <article class="card">
+            <span class="card__num">01</span>
+            <h3>Play 88 keys</h3>
+            <p>Click a key with the mouse, or type on your keyboard: Q to P for the white keys, the numbers for the black ones. Press - or = to move an octave.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">02</span>
+            <h3>Play a song</h3>
+            <p>Write a song on the Music sheet, one row for each note, or paste one in. Press play and watch the keys light up.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">03</span>
+            <h3>Record yourself</h3>
+            <p>Press the round button and play. Your notes go onto the Records sheet, ready to play back.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">04</span>
+            <h3>Windows and Mac</h3>
+            <p>One workbook for both. On a Mac, a one-time step installs two small sound helpers for Excel.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="watch">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">See it work</p>
+          <h2 class="title">Three short videos</h2>
+          <p class="lead">Each step is numbered on the screen. Turn the sound on to hear the piano.</p>
+        </div>
+        <div class="videos reveal">
+          <figure class="video">
+            <video controls preload="metadata" width="1920" height="1000">
+              <source src="assets/video/play-by-hand.mp4" type="video/mp4">
+            </video>
+            <figcaption><strong>Play by hand</strong>Click the keys, or type the letters on your keyboard.</figcaption>
+          </figure>
+          <figure class="video">
+            <video controls preload="metadata" width="1920" height="1000">
+              <source src="assets/video/play-a-song.mp4" type="video/mp4">
+            </video>
+            <figcaption><strong>Play a song</strong>Paste the notes into the Music sheet and press Play.</figcaption>
+          </figure>
+          <figure class="video">
+            <video controls preload="metadata" width="1920" height="1000">
+              <source src="assets/video/record-a-song.mp4" type="video/mp4">
+            </video>
+            <figcaption><strong>Record a song</strong>Press Record, play, and the notes land on the Records sheet. The recording has no sound.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band" id="how">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">How it works</p>
+          <h2 class="title">A click, a note, a sound</h2>
+          <p class="lead">Each key on the Piano sheet is a shape that runs a small macro. The macro finds the note's sound file in the folder next to the workbook and plays it.</p>
+        </div>
+        <figure class="diagram reveal">
+          <img src="assets/img/how-it-works.svg" width="726" height="170" alt="You click, type or play. piano.xlsm finds the note. The sound file, for example C4.mp3, is played. The speaker lets you hear it.">
+        </figure>
+        <ol class="flow reveal">
+          <li><strong>You</strong>click a key, type a letter, or press play.</li>
+          <li><strong>piano.xlsm</strong>finds the note, for example C4.</li>
+          <li><strong>The sound file</strong>C4.mp3 in piano-88-keys-mp3.</li>
+          <li><strong>The speaker</strong>and you hear it.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="more">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Read more</p>
+          <h2 class="title">Everything in the download</h2>
+        </div>
+        <div class="teasers reveal">
+          <a class="teaser" href="pages/get-started.html">
+            <p class="kicker">Get started</p>
+            <h3>Install in four steps</h3>
+            <p>Extract the zip, then unblock the workbook on Windows or install the sound helpers on a Mac.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="teaser" href="pages/songs.html">
+            <p class="kicker">Songs</p>
+            <h3>Four songs to play</h3>
+            <p>The Entertainer, The Blue Danube, and more, ready to paste onto the Music sheet.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="teaser" href="pages/faq.html">
+            <p class="kicker">FAQ</p>
+            <h3>If something fails</h3>
+            <p>No sound, no macros, or a coloured cell? The common problems and their fixes.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band cta-band">
+      <div class="wrap reveal">
+        <p class="kicker">Free download</p>
+        <h2 class="title">Open Excel. Play the piano.</h2>
+        <p class="lead">One zip file holds the workbook, the 88 piano sounds, four songs and the User's Manual.</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="assets/downloads/Piano-on-Excel.zip" download>
+            Download Piano on Excel <span class="btn__meta" data-download-size></span>
+          </a>
+          <a class="more" href="pages/get-started.html">How to install →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="wordmark" href="index.html">PIANO <span>ON</span> EXCEL</a>
+          <p>A playable piano in an Excel workbook, for Windows and Mac.</p>
+        </div>
+        <div>
+          <h2>Site</h2>
+          <ul>
+            <li><a href="pages/get-started.html">Get started</a></li>
+            <li><a href="pages/songs.html">Songs</a></li>
+            <li><a href="pages/faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Files</h2>
+          <ul>
+            <li><a href="assets/downloads/Piano-on-Excel.zip" download>Download (zip)</a></li>
+            <li><a href="assets/downloads/Users-Manual.pdf">User's Manual (PDF)</a></li>
+            <li><a href="assets/downloads/README.txt">README</a></li>
+            <li><a href="assets/downloads/SOUNDS-LICENSE.txt">Sounds license</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-base">The piano sounds are by Liam Lee (MIT License). Microsoft Excel is a trademark of Microsoft Corporation. This project is not affiliated with Microsoft. © 2026 Piano on Excel.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
