@@ -48,6 +48,47 @@
     reveals.forEach(function (el) { io.observe(el); });
   }
 
+  // Count clicks on Download and "Build it!" buttons in a Google Sheet (Apps
+  // Script web app: apps-script/click-log.gs). Empty = logging is off.
+  var CLICK_LOG_ENDPOINT = "https://script.google.com/macros/s/AKfycbyqzK0V6c5vilid0CYe23m5PJ6flzmVCx3mtkmPkqtfYyCcNY3B2qUWa6wsnrZmDGCafA/exec";
+
+  function clickEvent(href) {
+    if (/\.zip(\?|#|$)/i.test(href)) return "download_zip";
+    if (/\.csv(\?|#|$)/i.test(href)) return "download_csv";
+    if (/\.(pdf|txt)(\?|#|$)/i.test(href)) return "download_doc";
+    if (/gumroad\.com/i.test(href)) return "build_it";
+    return "";
+  }
+
+  document.addEventListener("click", function (e) {
+    if (!CLICK_LOG_ENDPOINT || !window.fetch) return;
+    try {
+      var a = e.target.closest("a[href]");
+      if (!a) return;
+      var href = a.getAttribute("href");
+      var event = clickEvent(href);
+      if (!event) return;
+      var place = a.closest("header") ? "header" : a.closest("footer") ? "footer" : "";
+      if (!place) {
+        var section = a.closest("section");
+        place = (section && (section.id || section.className.split(" ")[0])) || "page";
+      }
+      var text = (a.textContent || "").replace(/\s+/g, " ").trim();
+      fetch(CLICK_LOG_ENDPOINT, {
+        method: "POST",
+        mode: "no-cors",
+        keepalive: true,
+        body: JSON.stringify({
+          clickedAt: new Date().toISOString(),
+          event: event,
+          label: text + " (" + place + ")",
+          page: location.pathname,
+          href: href
+        })
+      }).catch(function () {});
+    } catch (err) {}
+  });
+
   // Show the size of the download, written by sync_release.sh. From file:// the
   // request fails, and the buttons simply show no size.
   var metas = document.querySelectorAll("[data-download-size]");
